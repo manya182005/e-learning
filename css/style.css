@@ -1,0 +1,587 @@
+/* ==============================
+   ROOT VARIABLES (Original Theme)
+================================ */
+:root {
+  --primary: #06BBCC;     /* original cyan color */
+  --secondary: #181d38;   /* dark blue */
+  --light: #F0FBFC;
+  --dark: #181d38;
+}
+
+/* ==============================
+   GENERAL
+================================ */
+body {
+  font-family: "Heebo", sans-serif;
+  color: #52565b;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--dark);
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* ==============================
+   TEXT COLORS
+================================ */
+.text-primary {
+  color: var(--primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary) !important;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #059aa8;
+  border-color: #059aa8;
+}
+
+.btn-light {
+  background: #fff;
+  border-color: #fff;
+}
+
+/* ==============================
+   NAVBAR
+================================ */
+.navbar {
+  font-weight: 600;
+}
+
+.navbar .nav-link {
+  margin-right: 20px;
+  color: var(--dark);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--primary);
+}
+
+.navbar-brand h2 {
+  color: var(--primary);
+}
+
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 0 45px rgba(0,0,0,.08);
+}
+/* HERO SECTION */
+
+.carousel-item {
+    height: 100vh;
+    min-height: 600px;
+    position: relative;
+}
+
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+body {
+    font-family: 'Heebo', sans-serif;
+}
+
+
+/* Dark overlay */
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* background: rgba(119, 121, 133, 0.7); */
+    z-index: 1;
+}
+
+.carousel-caption {
+    z-index: 2;
+    text-align: left;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #06BBCC;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #059aa8;
+}
+
+.btn-light {
+    background: #ffffff;
+    color: #181d38;
+}
+
+/* ARROWS RIGHT SIDE ONLY */
+.carousel-control-prev {
+    left: auto;
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-control-next {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-size: 50% 50%;
+}
+
+
+/* Blur overlay */
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 29, 56, 0.55);
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+.carousel-caption {
+  z-index: 2;
+}
+
+.carousel-caption h5 {
+  color: var(--primary);
+  letter-spacing: 1px;
+}
+
+.carousel-caption h1,
+.carousel-caption p {
+  color: #fff;
+}
+
+/* Carousel arrows */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 60px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--primary);
+  border-radius: 50%;
+  padding: 15px;
+  background-size: 50% 50%;
+}
+
+/* ==============================
+   SERVICES
+================================ */
+.service-item {
+  background: #fff;
+  box-shadow: 0 0 45px rgba(0,0,0,.08);
+  transition: .5s;
+}
+
+.service-item:hover {
+  transform: translateY(-10px);
+  background: var(--primary);
+}
+
+.service-item:hover h5,
+.service-item:hover p,
+.service-item:hover i {
+  color: #fff !important;
+}
+
+/* ==============================
+   SECTION TITLES
+================================ */
+.section-title {
+  position: relative;
+  display: inline-block;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.section-title::before,
+.section-title::after {
+  position: absolute;
+  content: "";
+  height: 2px;
+  background: var(--primary);
+  top: 50%;
+}
+
+.section-title::before {
+  width: 30px;
+  left: -40px;
+}
+
+.section-title::after {
+  width: 30px;
+  right: -40px;
+}
+
+/* ==============================
+   IMAGE HOVER EFFECT (GLOBAL)
+   Applies everywhere
+================================ */
+img,
+.course-item,
+.service-item,
+.position-relative {
+  transition: .5s;
+}
+
+.position-relative:hover img,
+.course-item:hover img {
+  transform: scale(1.1);
+}
+
+/* ==============================
+   ABOUT
+================================ */
+img.rounded {
+  border-radius: 10px;
+}
+
+/* ==============================
+   CATEGORIES
+================================ */
+.position-relative {
+  overflow: hidden;
+}
+
+.position-relative .bg-white {
+  transition: .3s;
+}
+
+.position-relative:hover .bg-white {
+  background: var(--primary) !important;
+}
+
+.position-relative:hover h5,
+.position-relative:hover small {
+  color: #fff !important;
+}
+
+/* ==============================
+   COURSES
+================================ */
+.course-item {
+  box-shadow: 0 0 45px rgba(0,0,0,.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.course-item img {
+  transition: .5s;
+}
+
+.course-item:hover img {
+  transform: scale(1.15);
+}
+
+.course-item h5 {
+  color: var(--dark);
+}
+
+/* ==============================
+   BUTTON HOVER
+================================ */
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 991px) {
+  .carousel-item img {
+    height: 80vh;
+  }
+
+  .navbar .btn {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .carousel-caption h1 {
+    font-size: 32px;
+  }
+
+  .carousel-caption p {
+    font-size: 16px;
+  }
+}
+ /* Instructor card */
+/* ============================= */
+/* Instructor Image Hover Effect */
+/* ============================= */
+
+.team-item {
+  transition: 0.3s;
+}
+
+/* Image wrapper */
+.img-wrapper {
+  overflow: hidden;
+}
+
+/* Image */
+.img-wrapper img {
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+/* Zoom ONLY when hovering image */
+.img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+
+
+
+
+/* ==============================
+   TESTIMONIAL SECTION
+============================== */
+
+/* Section spacing (fit nicely in screen) */
+.container-xl.py-5 {
+    padding: 60px 0 !important;
+}
+
+/* Heading spacing */
+.text-center.mb-4 {
+    margin-bottom: 40px !important;
+}
+
+/* Card layout */
+.testimonial-item {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.4s ease;
+}
+
+/* PERFECT CIRCLE IMAGE */
+.testimonial-img {
+    width: 90px !important;
+    height: 90px !important;
+    min-width: 90px;
+    min-height: 90px;
+    max-width: 90px;
+    max-height: 90px;
+    border-radius: 50% !important;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+    border: 3px solid #06BBCC;
+}
+
+/* Text box */
+.testimonial-text {
+    background: #f1f8ff;
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.4s ease;
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Remove owl fade or scale */
+.owl-carousel .owl-item {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+}
+
+/* Proper spacing */
+.testimonial-carousel .owl-item {
+    padding: 15px 10px;
+}
+
+/* ==============================
+   CENTER CARD HIGHLIGHT
+============================== */
+
+.testimonial-carousel .owl-item.active.center .testimonial-text {
+    background: #06BBCC !important;
+    color: #100606 !important;
+}
+
+.testimonial-carousel .owl-item.active.center h5,
+.testimonial-carousel .owl-item.active.center small {
+    color: #0a0303 !important;
+}
+
+/* ==============================
+   DOTS STYLE
+============================== */
+
+.owl-theme .owl-dots {
+    margin-top: 25px;
+}
+
+.owl-theme .owl-dots .owl-dot span {
+    width: 10px;
+    height: 10px;
+    background: #ddd;
+    border-radius: 50%;
+    margin: 4px;
+    transition: 0.3s;
+}
+
+.owl-theme .owl-dots .owl-dot.active span {
+    background: #06BBCC;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+    .container-xl.py-5 {
+        padding: 50px 0 !important;
+    }
+
+    .testimonial-text {
+        min-height: auto;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container-xl.py-5 {
+        padding: 40px 0 !important;
+    }
+
+    .testimonial-item {
+        padding: 15px 10px;
+    }
+}
+
+
+
+
+
+.footer {
+    background-color: #181d38 !important;
+    color: #ffffff;
+}
+
+
+.footer .btn-link {
+    display: block;
+    color: #ffffff;
+    padding: 5px 0;
+    text-align: left;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer .btn-link:hover {
+    color: #06BBCC;
+    padding-left: 10px;
+}
+
+.footer .btn-social {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+    transition: .3s;
+}
+
+.footer .btn-social:hover {
+    background: #06BBCC;
+    border-color: #06BBCC;
+}
+
+.footer-menu a {
+    margin-left: 15px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-menu a:hover {
+    color: #06BBCC;
+}
+
+.copyright {
+    padding: 25px 0;
+    border-top: 1px solid rgba(256,256,256,.1);
+}
+
+/* Back To Top */
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: none;
+}
+
+.back-to-top.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* Remove any fading or scaling */
+.owl-carousel .owl-item {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+    transition: all 0.4s ease;
+}
+ /* <!-- About.html--> */
+ body {
+    font-family: 'Heebo', sans-serif;
+}
+
+.page-header {
+    background: linear-gradient(rgba(24, 29, 56, .7), rgba(24, 29, 56, .7)),
+                url("../image/carousel-1.jpg") center center no-repeat;
+    background-size: cover;
+}
+
+/* back to top button */
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 30px;
+    bottom: 30px;
+    z-index: 99;
+}
+
+.btn-lg-square {
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ /* 404 */
+ .display-1 {
+    font-size: 100px;
+    font-weight: 800;
+}
+
